@@ -11,7 +11,7 @@
 
 Product leader who ships AI systems.
 
-I have worked on AI products for close to a decade, and since 2025 I
+I have worked on AI products for 10+ years, and since 2025 I
 build them as well as direct them.
 
 **2016** shaped requirements for an AI bidding engine at Acquisio and took
